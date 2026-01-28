@@ -1,0 +1,1 @@
+#ifndef INSERT_DATA_H #define INSERT_DATA_H #include "get_data.h"  void sonuclari_yaz(const char* dosya_adi, GunlukVeri veriler[], int adet,                     double genel_ort, GunlukVeri en_yuksek, GunlukVeri en_dusuk);  #endif
